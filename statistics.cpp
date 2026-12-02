@@ -142,10 +142,10 @@ void calculateStatistics(const Observation data[], int capacity) {
     cout << "COLUMN : " << columnName << endl;
 
     cout << fixed << setprecision(2);
-    cout << "MEAN : " << mean << endl;
-    cout << "MEDIAN : " << median << endl;
+    cout << "MEAN : " << mean << endl; //promedio la suma de todos
+    cout << "MEDIAN : " << median << endl; // Mediana el numero que queda justo en el medio
 
-    cout << "MODE : ";
+    cout << "MODE : "; // Moda el numero que mas se repite
 
     // Si ningun valor se repite, no existe moda.
     if (maxFrequency == 1) {
